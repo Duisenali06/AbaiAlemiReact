@@ -46,7 +46,7 @@ service cloud.firestore {
         function validPlan(p) {
           return str(p.title, 3, 60)
             && p.goal is string && p.goal.size() <= 300
-            && p.deadline is string && p.deadline.matches('^\\d{4}-\\d{2}-\\d{2}$')
+            && p.deadline is string && p.deadline.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
             && p.dailyMinutes is int && p.dailyMinutes >= 5 && p.dailyMinutes <= 180
             && p.status in ['active', 'completed']
             && p.workIds is list && p.workIds.size() <= 200
