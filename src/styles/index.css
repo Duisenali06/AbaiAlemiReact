@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* Modern Kazakh Editorial — палитра сайта */
+@theme {
+  --color-milk: #f7f1e6;
+  --color-paper: #fffaf1;
+  --color-sand: #ece2cf;
+  --color-ink: #2b1d14;
+  --color-ink-soft: #5c4636;
+  --color-forest: #1f4d3a;
+  --color-forest-dark: #163828;
+  --color-gold: #b8893a;
+  --color-gold-light: #d4ad5f;
+
+  --font-serif: "Cormorant Garamond", "PT Serif", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-milk);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-gold-light);
+  color: var(--color-ink);
+}
+
+/* Тонкий фон-орнамент для акцентных блоков */
+.ornament-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath d='M40 10c6 8 6 14 0 20-6-6-6-12 0-20zm0 60c-6-8-6-14 0-20 6 6 6 12 0 20zM10 40c8-6 14-6 20 0-6 6-12 6-20 0zm60 0c-8 6-14 6-20 0 6-6 12-6 20 0z' fill='%23d4ad5f' fill-opacity='0.12'/%3E%3C/svg%3E");
+}
+
+.poem-text {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  line-height: 1.75;
+  white-space: pre-line;
+}
